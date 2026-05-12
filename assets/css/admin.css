@@ -1,0 +1,325 @@
+/* ── Base ─────────────────────────────────────────────────────── */
+.wptlc-wrap { max-width: 1200px; }
+
+.wptlc-page-title {
+    font-size: 22px !important;
+    margin-bottom: 20px !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ── Grid ────────────────────────────────────────────────────── */
+.wptlc-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+@media ( max-width: 900px ) {
+    .wptlc-grid { grid-template-columns: 1fr; }
+}
+
+/* ── Cards ───────────────────────────────────────────────────── */
+.wptlc-card {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    padding: 20px 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+}
+
+.wptlc-card h2 {
+    font-size: 15px !important;
+    margin: 0 0 16px !important;
+    padding: 0 !important;
+    border: none !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.wptlc-card-narrow {
+    min-width: 0;
+}
+
+.wptlc-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.wptlc-card-header h2 {
+    margin: 0 !important;
+}
+
+/* ── Stats Row ───────────────────────────────────────────────── */
+.wptlc-stats-row {
+    display: grid;
+    grid-template-columns: repeat( auto-fit, minmax( 160px, 1fr ) );
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.wptlc-stat-card {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    padding: 16px 20px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.wptlc-stat-highlight {
+    border-color: #2271b1;
+    background: #f0f6fc;
+}
+
+.wptlc-stat-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2327;
+    line-height: 1.2;
+}
+
+.wptlc-stat-highlight .wptlc-stat-number {
+    color: #2271b1;
+}
+
+.wptlc-stat-label {
+    font-size: 12px;
+    color: #646970;
+    margin-top: 4px;
+}
+
+.wptlc-stat-link {
+    display: inline-block;
+    font-size: 11px;
+    margin-top: 8px;
+    color: #2271b1;
+    text-decoration: none;
+}
+
+/* ── Tables ──────────────────────────────────────────────────── */
+.wptlc-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13px;
+}
+
+.wptlc-table th,
+.wptlc-table td {
+    padding: 8px 12px !important;
+    vertical-align: middle !important;
+}
+
+.wptlc-table th {
+    font-weight: 600;
+    background: #f6f7f7;
+    border-bottom: 1px solid #e2e4e7;
+}
+
+/* ── Badges ──────────────────────────────────────────────────── */
+.wptlc-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #e2e4e7;
+    color: #50575e;
+}
+
+.wptlc-badge-restricted { background: #fce9e9; color: #b32d2e; }
+.wptlc-badge-open       { background: #edfaef; color: #00a32a; }
+.wptlc-badge-active     { background: #edfaef; color: #00a32a; }
+.wptlc-badge-inactive   { background: #f0f0f1; color: #646970; }
+.wptlc-badge-status     { background: #e7f3ff; color: #2271b1; }
+
+/* ── Duration ────────────────────────────────────────────────── */
+.wptlc-duration {
+    font-weight: 600;
+    color: #2271b1;
+    background: #f0f6fc;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* ── Date label ──────────────────────────────────────────────── */
+.wptlc-date {
+    font-weight: 400;
+    font-size: 12px;
+    color: #646970;
+    margin-left: 4px;
+}
+
+/* ── Count badge ─────────────────────────────────────────────── */
+.wptlc-count {
+    background: #2271b1;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ── Fields ──────────────────────────────────────────────────── */
+.wptlc-field {
+    margin-bottom: 14px;
+}
+
+.wptlc-field label {
+    display: block;
+    font-weight: 600;
+    font-size: 12px;
+    color: #1d2327;
+    margin-bottom: 4px;
+}
+
+.wptlc-field input,
+.wptlc-field select,
+.wptlc-field textarea {
+    max-width: 100%;
+}
+
+.wptlc-form-row {
+    display: grid;
+    grid-template-columns: repeat( auto-fill, minmax( 200px, 1fr ) );
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+/* ── Filter bar ──────────────────────────────────────────────── */
+.wptlc-filter-bar { margin-bottom: 20px; }
+
+.wptlc-filter-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.wptlc-filter-row label {
+    font-weight: 600;
+    font-size: 12px;
+    color: #1d2327;
+}
+
+.wptlc-project-filter {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* ── Messages ────────────────────────────────────────────────── */
+.wptlc-msg-success {
+    color: #00a32a;
+    background: #edfaef;
+    border-left: 3px solid #00a32a;
+    padding: 8px 12px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+}
+
+.wptlc-msg-error {
+    color: #b32d2e;
+    background: #fce9e9;
+    border-left: 3px solid #b32d2e;
+    padding: 8px 12px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+}
+
+.wptlc-error { color: #b32d2e; font-size: 13px; }
+.wptlc-muted { color: #646970; font-size: 13px; }
+
+/* ── Progress bar ────────────────────────────────────────────── */
+.wptlc-progress {
+    background: #e2e4e7;
+    border-radius: 4px;
+    height: 6px;
+    width: 120px;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.wptlc-progress-bar {
+    background: #2271b1;
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.4s;
+}
+
+/* ── Project list ────────────────────────────────────────────── */
+.wptlc-project-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.wptlc-project-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 13px;
+}
+
+.wptlc-project-list li:last-child { border-bottom: none; }
+
+.wptlc-project-dot {
+    width: 8px;
+    height: 8px;
+    background: #2271b1;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.wptlc-notes {
+    max-width: 200px;
+    color: #646970;
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ── Dashboard Widget ────────────────────────────────────────── */
+.wptlc-widget { font-size: 13px; }
+
+.wptlc-widget-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.wptlc-widget-table th,
+.wptlc-widget-table td {
+    padding: 5px 8px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.wptlc-widget-table th {
+    font-weight: 600;
+    background: #f6f7f7;
+}
+
+.wptlc-widget-footer {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #646970;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 8px;
+}
